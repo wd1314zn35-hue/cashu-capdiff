@@ -1,0 +1,39 @@
+{
+  "name": "Fictional Workshop Mint",
+  "nuts": {
+    "4": {
+      "disabled": false,
+      "methods": [
+        {
+          "method": "bolt11",
+          "unit": "sat",
+          "min_amount": 1,
+          "max_amount": 100000
+        },
+        {
+          "method": "bolt12",
+          "unit": "sat",
+          "min_amount": 10,
+          "max_amount": 5000
+        }
+      ]
+    },
+    "5": {
+      "disabled": false,
+      "methods": [
+        {
+          "method": "bolt11",
+          "unit": "sat",
+          "min_amount": 5,
+          "max_amount": 10000
+        },
+        {
+          "method": "bolt11",
+          "unit": "usd",
+          "min_amount": 1,
+          "max_amount": null
+        }
+      ]
+    }
+  }
+}
